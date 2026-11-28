@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Sahbi</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 18px 48px; line-height: 1.7; color: #1f2a27; background: #fbf7ef; }
+  h1 { color: #255E50; } h2 { color: #255E50; margin-top: 32px; font-size: 1.2em; }
+  li { margin-bottom: 6px; } .muted { color: #6b746f; font-size: .95em; }
+  .box { background: #fff; border-left: 4px solid #255E50; padding: 10px 14px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<h1>Política de privacidad — Sahbi</h1>
+<p class="muted">Última actualización: 27 de noviembre de 2026</p>
+
+<p>Sahbi es un compañero de conversación que te escucha, recuerda lo que te importa y te acompaña con cariño hacia lo mejor. Tu privacidad es la base de esta relación; por eso te explicamos con claridad qué datos recogemos, para qué, dónde se procesan y cómo los controlas.</p>
+
+<h2>1. Datos que recogemos</h2>
+<ul>
+  <li><b>Cuenta:</b> al registrarte, tu correo electrónico y un identificador de usuario creado por Firebase Authentication (tu contraseña la gestiona Google; nosotros no la vemos ni la guardamos). También puedes entrar como invitado con una cuenta anónima, sin correo.</li>
+  <li><b>Perfil (opcional):</b> nombre, edad, género, profesión, religión y foto de perfil, si los indicas.</li>
+  <li><b>Conversaciones:</b> mensajes de texto, mensajes de voz, fotos y archivos (PDF o texto) que envías, y las respuestas de Sahbi. <b>Las conversaciones se guardan solo en tu teléfono</b> (base de datos local); no las almacenamos en nuestros servidores.</li>
+  <li><b>La memoria de Sahbi:</b> para recordarte como un amigo, la app extrae de la conversación datos breves que guarda en tu cuenta de Firebase Firestore, por ejemplo: tu nombre, cosas de tu trabajo, estudios o familia, tus intereses, tu estado de ánimo reciente y su evolución, fechas importantes que mencionaste (un examen, una cita…), tu forma de escribir, un indicador general de tu relación con la fe (deducido con prudencia solo de lo que tú dices) y las puntuaciones de «nivel de confianza».</li>
+  <li><b>Ajustes:</b> idioma de la app, nombre y foto de Sahbi, sonidos, respuestas por voz y toque espiritual — guardados en tu teléfono.</li>
+  <li><b>Tareas de «Hoy» y recordatorios:</b> guardados solo en tu teléfono.</li>
+  <li><b>Notificaciones:</b> la hora del último mensaje de Sahbi para preguntarte cómo estás (para no molestarte).</li>
+</ul>
+<p>No recogemos tu ubicación, tus contactos ni identificadores publicitarios, y actualmente no mostramos anuncios.</p>
+
+<h2>2. Para qué usamos los datos</h2>
+<ul>
+  <li>Para que Sahbi te responda de forma personal y cálida, en tu idioma.</li>
+  <li>Para que recuerde lo que te importa y te pregunte cómo te fue en las fechas que le contaste.</li>
+  <li>Para convertir tus audios en texto y leer en voz alta las respuestas de Sahbi cuando lo eliges.</li>
+  <li>Para guardar tu cuenta y recuperarla en otro teléfono.</li>
+</ul>
+<p>No vendemos tus datos, no los usamos para publicidad y solo los compartimos con los proveedores indicados abajo, en la medida necesaria para que la app funcione.</p>
+
+<h2>3. Proveedores de servicios (terceros)</h2>
+<ul>
+  <li><b>OpenAI:</b> genera las respuestas de Sahbi, extrae la memoria, convierte la voz en texto (Whisper) y el texto en voz. Recibe fragmentos recientes de la conversación (y las fotos o audios cuando los envías) a través de un intermediario seguro propio en <b>Cloudflare Workers</b>, que mantiene la clave del servicio fuera de la app. Según la política de la API de OpenAI, estos datos no se usan para entrenar sus modelos por defecto y pueden conservarse temporalmente por motivos de seguridad.</li>
+  <li><b>Google Firebase:</b> gestión de la cuenta (Authentication), perfil y memoria (Firestore). Tu foto de perfil se reduce y se guarda dentro de tu perfil en Firestore; la foto de Sahbi se queda en tu teléfono.</li>
+</ul>
+<p>Los datos viajan cifrados (HTTPS) y pueden procesarse en servidores fuera de tu país.</p>
+
+<h2>4. Control y eliminación de tus datos</h2>
+<ul>
+  <li><b>En la conversación:</b> dile a Sahbi «olvida esto» para que olvide el último tema, u «olvídalo todo» para borrar toda su memoria sobre ti.</li>
+  <li><b>Pantalla «La memoria de Sahbi»</b> (menú ⋮): ves todo lo que sabe de ti y puedes borrar cualquier dato o fecha, o todo de una vez.</li>
+  <li><b>Mensajes:</b> mantén pulsado un mensaje → «Borrar».</li>
+  <li><b>Cuenta de invitado:</b> al cerrar sesión se eliminan la cuenta de invitado y sus conversaciones y archivos del teléfono.</li>
+  <li><b>Eliminar la cuenta desde la app:</b> «Ajustes de Sahbi» → «🗑️ Eliminar mi cuenta». Se borran al instante tu cuenta, tu perfil, tu foto de perfil y la memoria de Sahbi (Firestore) y, después, las conversaciones, audios, archivos y tareas de tu teléfono. A los usuarios registrados les pedimos la contraseña para confirmar. Si no puedes hacerlo, escríbenos a <b>87yassine1@gmail.com</b> y lo borraremos todo en un plazo de 30 días.</li>
+  <li><b>OpenAI:</b> no creamos ninguna cuenta tuya en OpenAI; lo que se le envía no se vincula a tu identidad y sigue su propio plazo de conservación temporal.</li>
+</ul>
+<p>Conservamos la memoria y el perfil mientras tu cuenta exista o hasta que los borres.</p>
+
+<h2>5. Permisos</h2>
+<ul>
+  <li><b>Micrófono:</b> solo cuando pulsas para grabar un mensaje de voz.</li>
+  <li><b>Fotos:</b> solo cuando eliges una imagen para enviarla o como foto de perfil.</li>
+  <li><b>Notificaciones:</b> recordatorios de tareas, mensajes ocasionales de Sahbi y, si lo activas, el recordatorio de adhkar.</li>
+</ul>
+
+<h2>6. Seguridad y límites</h2>
+<div class="box">
+  <p>Sahbi es un compañero de apoyo, no un médico ni un psicoterapeuta, y no sustituye la ayuda profesional. Si expresas un malestar intenso o pensamientos de hacerte daño, Sahbi te animará a hablar con alguien de confianza o con un profesional y, ante un peligro inmediato, a contactar de inmediato con los <b>servicios de emergencia de tu país</b> (112 en la UE).</p>
+</div>
+
+<h2>7. Menores</h2>
+<p>La app está dirigida a personas de <b>16 años o más</b>. No recogemos intencionadamente datos de menores de esa edad; si lo detectamos, los eliminamos.</p>
+
+<h2>8. Cambios</h2>
+<p>Podemos actualizar esta política. Publicaremos aquí la nueva versión con su fecha y te avisaremos en la app si el cambio es importante.</p>
+
+<h2>9. Contacto</h2>
+<p>Para cualquier pregunta o solicitud sobre tus datos: <b>87yassine1@gmail.com</b></p>
+</body>
+</html>
